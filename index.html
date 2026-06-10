@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+        
+        body {
+            font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfdfd;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        /* Header Section */
+        .header {
+            text-align: left;
+            border-bottom: 3px solid #3d5afe;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .header-title h1 {
+            color: #1a237e;
+            margin: 0;
+            text-transform: uppercase;
+            font-size: 22pt;
+            letter-spacing: 1px;
+        }
+
+        .header-title p {
+            font-size: 11pt;
+            color: #3d5afe;
+            margin: 5px 0 0 0;
+            font-weight: 600;
+        }
+
+        .version-badge {
+            background: #3d5afe;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 10pt;
+            font-weight: bold;
+        }
+
+        /* Section Styling */
+        h2 {
+            color: #1a237e;
+            font-size: 14pt;
+            display: flex;
+            align-items: center;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background-color: #3d5afe;
+            margin-right: 10px;
+            border-radius: 2px;
+        }
+
+        .content-section {
+            margin-bottom: 35px;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        /* Info Table */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .info-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .info-table td.label {
+            width: 30%;
+            background-color: #f8f9fa;
+            font-weight: 600;
+            color: #546e7a;
+            font-size: 10pt;
+        }
+
+        .info-table td.value {
+            color: #263238;
+            font-size: 10pt;
+        }
+
+        /* Image Placeholder */
+        .image-container {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 280px;
+            background-color: #f1f3f9;
+            border: 2px dashed #bdc3c7;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .image-placeholder:hover {
+            background-color: #e8ebf3;
+            border-color: #3d5afe;
+        }
+
+        .image-placeholder span {
+            color: #7f8c8d;
+            font-size: 10pt;
+            font-weight: 500;
+        }
+
+        .caption {
+            margin-top: 10px;
+            font-size: 9pt;
+            color: #95a5a6;
+            font-style: italic;
+        }
+
+        /* Tech Stack Tags */
+        .tech-tag {
+            display: inline-block;
+            background: #e3f2fd;
+            color: #1565c0;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 9pt;
+            margin-right: 5px;
+            font-weight: 600;
+        }
+
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #d81b60;
+            font-family: 'Consolas', monospace;
+            font-size: 9.5pt;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 9pt;
+            text-align: center;
+            color: #94a3b8;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-title">
+                <h1>Laporan Pengembangan</h1>
+                <p>Modern Assignment Tracker (MAT)</p>
+            </div>
+            <div class="version-badge">V2.5 - PRODUCTION</div>
+        </div>
+
+        <div class="content-section">
+            <h2>1. Informasi Proyek</h2>
+            <table class="info-table">
+                <tr>
+                    <td class="label">Nama Pengembang</td>
+                    <td class="value"><strong>Muhammad Fahrul Bahri</strong></td>
+                </tr>
+                <tr>
+                    <td class="label">Nama Aplikasi</td>
+                    <td class="value">Modern Assignment Tracker (MAT)</td>
+                </tr>
+                <tr>
+                    <td class="label">Platform Hosting</td>
+                    <td class="value">InfinityFree (<code>sql212.infinityfree.com</code>)</td>
+                </tr>
+                <tr>
+                    <td class="label">Teknologi Utama</td>
+                    <td class="value">
+                        <span class="tech-tag">PHP 8.x</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Cyber-Noir CSS</span>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="content-section">
+            <h2>2. Visualisasi Antarmuka (UI)</h2>
+            <p>Aplikasi mengadopsi tema <strong>Cyber-Noir</strong> yang menggabungkan elemen estetika <em>dark-mode</em> dengan aksen <em>Electric Blue</em>. Desain ini bertujuan meminimalisir kelelahan mata (eye-strain) bagi mahasiswa saat menginput tugas di malam hari.</p>
+            
+            <div class="image-container">
+                <div class="image-placeholder">
+                    <span>[TANGKAPAN LAYAR LANDING PAGE]</span>
+                </div>
+                <p class="caption">Gambar 1.1: Dashboard Utama dengan skema warna Cyber-Noir</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>3. Arsitektur Database</h2>
+            <p>Implementasi menggunakan MySQL pada server produksi. Database <code>if0_41898118_db_manajemen_tugas</code> dirancang untuk menangani relasi antara tabel pengguna dan jadwal tugas secara atomik.</p>
+            
+            <div class="image-container">
+                <div class="image-placeholder" style="height: 200px;">
+                    <span>[TANGKAPAN LAYAR STRUKTUR PHPMYADMIN]</span>
+                </div>
+                <p class="caption">Gambar 2.1: Skema tabel dan relasi pada phpMyAdmin</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>4. Deployment & Sinkronisasi</h2>
+            <p>Deployment dilakukan via <strong>FTP/File Manager</strong> ke direktori <code>htdocs</code>. File konfigurasi <code>koneksi.php</code> telah dienkripsi secara fungsional untuk mengarah ke host <code>sql212.infinityfree.com</code> guna sinkronisasi data antar perangkat.</p>
+            
+            <div class="image-container">
+                <div class="image-placeholder" style="height: 180px;">
+                    <span>[TANGKAPAN LAYAR STRUKTUR HTDOCS]</span>
+                </div>
+                <p class="caption">Gambar 3.1: Struktur direktori file pada server hosting</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>5. Kesimpulan</h2>
+            <p>Secara keseluruhan, <strong>MAT V2.5</strong> telah mencapai fase stabil pada lingkungan <em>cloud hosting</em>. Sistem siap digunakan untuk mendukung produktivitas akademik dengan efisiensi manajemen data yang optimal.</p>
+        </div>
+
+        <div class="footer">
+            Dokumen Dokumentasi Teknis - Dihasilkan secara otomatis
+            <br><strong>Copyright &copy; 2026 - Muhammad Fahrul Bahri</strong>
+        </div>
+    </div>
+</body>
+</html>
